@@ -1,0 +1,8 @@
+name: PremiumAuthBridge
+version: '${version}'
+
+main: com.example.premiumauthbridge.PremiumAuthBridge
+api-version: '1.21.11'
+depend: [AuthMe]
+authors: [sikadi233]
+description: 正版玩家自动登录，离线玩家需要密码

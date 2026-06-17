@@ -1,0 +1,20 @@
+# 正版玩家自动注册（首次加入时自动创建 AuthMe 账户）
+auto-register: true
+
+# 正版玩家自动登录（每次加入无需密码）
+auto-login: true
+
+# 使用正版 UUID（改名后数据不丢失）
+premium-uuid: true
+
+# 自动加载正版皮肤
+forward-skin: true
+
+# Mojang API 查询结果缓存时间（分钟）
+cache-ttl: 30
+
+# 每分钟最大 Mojang API 请求数（Mojang 限制为 600/10min）
+rate-limit: 60
+
+# 是否在控制台打印调试信息
+debug: false
